@@ -84,7 +84,7 @@ const config = {
       colorMode: {
         disableSwitch: true,
         defaultMode: 'light',
-        respectPrefersColorScheme: true,
+        respectPrefersColorScheme: false,
       },
       navbar: {
         //title: 'My Site',
