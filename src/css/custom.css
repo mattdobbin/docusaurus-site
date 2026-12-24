@@ -84,6 +84,7 @@ ol ol {
   margin: 0;
   font-size: 0.9rem;
   line-height: 1.35;
+  --ifm-paragraph-margin-bottom: 0;
 }
 
 .resume-divider {
@@ -93,8 +94,16 @@ ol ol {
 }
 
 .resume-actions {
-  margin: 0 0 0.75rem;
-  text-align: right;
+  color: #3e7aa2;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.resume-header .resume-actions {
+  margin: 0.50rem 0 0;
+  --ifm-paragraph-margin-bottom: 0;
 }
 
 .resume-page h2 {
@@ -116,6 +125,7 @@ ol ol {
   justify-content: space-between;
   gap: 1rem;
   align-items: baseline;
+  line-height: 1.2;
 }
 
 .resume-job-heading strong {
@@ -124,20 +134,22 @@ ol ol {
 
 .resume-job-heading span {
   flex-shrink: 0;
-  font-size: 0.875rem;
+  font-size: 1rem;
 }
 
 .resume-company {
-  margin: 0.05rem 0 0.2rem;
+  margin: 0 0 0.2rem;
+  line-height: 1.2;
 }
 
 .resume-job ul {
   margin: 0.15rem 0 0.45rem;
-  padding-left: 1.1rem;
+  padding-left: 2.8rem;
 }
 
 .resume-job li {
   margin: 0.12rem 0;
+  padding-left: 0.7rem;
 }
 
 @media (max-width: 600px) {
@@ -190,7 +202,7 @@ ol ol {
     font-size: 11pt;
   }
 
-  .resume-contact {
+.resume-contact {
     font-size: 8.5pt;
   }
 
