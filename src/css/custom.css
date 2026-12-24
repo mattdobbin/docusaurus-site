@@ -43,3 +43,52 @@ ol ol {
 .navbar__logo {
   height: 3rem; /* default is usually 2rem — increase this number */
 }
+
+.resume-page {
+  max-width: 780px;
+  margin: 2rem auto;
+  line-height: 1.5;
+}
+
+@media print {
+  @page {
+    size: Letter;
+    margin: 0.55in;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #171717 !important;
+  }
+
+  .navbar,
+  .footer,
+  .pagination-nav {
+    display: none !important;
+  }
+
+  .resume-page {
+    max-width: none;
+    margin: 0;
+    font-size: 10pt;
+  }
+
+  .resume-page h1,
+  .resume-page h2,
+  .resume-page h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .resume-page p,
+  .resume-page li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .resume-page a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

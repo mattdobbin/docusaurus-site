@@ -99,7 +99,7 @@ const config = {
           },
           {to: '/ai-workflows', label: 'AI Worflows', position: 'left'},
           {
-            href: 'https://mattdobbin.github.io/docusaurus-site/files/Matt-Dobbin-Resume.pdf',
+            to: '/resume',
             label: 'Resume',
             position: 'right',
           },
