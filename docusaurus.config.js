@@ -83,6 +83,7 @@ const config = {
       image: 'img/docusaurus-social-card.jpg',
       colorMode: {
         disableSwitch: true,
+        defaultMode: 'light',
         respectPrefersColorScheme: true,
       },
       navbar: {
