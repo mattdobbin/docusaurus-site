@@ -1,44 +1,58 @@
-
 ---
 title: Resume
 description: Matt Dobbin's professional resume
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 <div className="resume-page">
 
-# Matt Dobbin
+<header className="resume-header">
+  <h1>MATT <span className="resume-name-accent">DOBBIN</span></h1>
+  <p className="resume-title">SENIOR TECHNICAL WRITER</p>
+  <p className="resume-contact">
+    mattdobbin10@gmail.com<br />
+    416-577-2683<br />
+    Ottawa<br />
+    <a href="https://mattdobbin.github.io/docusaurus-site/">
+  https://mattdobbin.github.io/docusaurus-site/
+</a>
+  </p>
+</header>
 
-**[Professional title]** · [City, Province]  
-[Email](mailto:you@example.com) · [LinkedIn](https://www.linkedin.com/in/your-profile/)
+<hr className="resume-divider" />
 
-## Professional Summary
+<p className="resume-actions">
+  <a href={useBaseUrl('/files/Matt-Dobbin-Resume.pdf')} download>
+    Download PDF
+  </a>
+</p>
 
-[Write a brief summary of your experience and strengths.]
+<h2>RELEVANT EXPERIENCE</h2>
 
-## Experience
+<div className="resume-job">
+  <div className="resume-job-heading">
+    <strong>[Job Title]</strong>
+    <span>[Month Year] – Present</span>
+  </div>
+  <p className="resume-company">[Company — Product or Division]</p>
+  <ul>
+    <li>[Achievement or responsibility]</li>
+    <li>[Achievement or responsibility]</li>
+    <li>[Achievement or responsibility]</li>
+  </ul>
+</div>
 
-### [Job Title] — [Company]
-
-*[Month Year] – [Month Year or Present]*
-
-- [Achievement or responsibility]
-- [Achievement or responsibility]
-
-### [Previous Job Title] — [Company]
-
-*[Month Year] – [Month Year]*
-
-- [Achievement or responsibility]
-- [Achievement or responsibility]
-
-## Skills
-
-[Skill] · [Skill] · [Skill] · [Skill]
-
-## Education
-
-### [Degree or Credential] — [Institution]
-
-*[Year]*
+<div className="resume-job">
+  <div className="resume-job-heading">
+    <strong>[Previous Job Title]</strong>
+    <span>[Month Year] – [Month Year]</span>
+  </div>
+  <p className="resume-company">[Company — Product or Division]</p>
+  <ul>
+    <li>[Achievement or responsibility]</li>
+    <li>[Achievement or responsibility]</li>
+  </ul>
+</div>
 
 </div>
