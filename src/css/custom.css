@@ -144,7 +144,7 @@ ol ol {
 
 .resume-job ul {
   margin: 0.15rem 0 0.45rem;
-  padding-left: 2.8rem;
+  padding-left: 2.3rem;
 }
 
 .resume-job li {
@@ -166,7 +166,7 @@ ol ol {
 @media print {
   @page {
     size: Letter;
-    margin: 0.55in;
+    margin: 0.75in;
   }
 
   html,
@@ -190,36 +190,36 @@ ol ol {
     box-shadow: none;
     background: #fff;
     color: #111;
-    font-size: 9pt;
+    font-size: 10pt;
     line-height: 1.22;
   }
 
   .resume-header h1 {
-    font-size: 22pt;
+    font-size: 28pt;
   }
 
   .resume-title {
-    font-size: 11pt;
+    font-size: 14pt;
   }
 
-.resume-contact {
-    font-size: 8.5pt;
-  }
+  .resume-contact {
+      font-size: 9pt;
+    }
 
   .resume-page h2 {
-    font-size: 8.5pt;
+    font-size: 9.5pt;
     break-after: avoid;
     page-break-after: avoid;
   }
 
-  .resume-job-heading strong {
-    font-size: 9pt;
+  .resume-job-heading strong,
+  .resume-job-heading span {
+    font-size: 10pt;
   }
 
-  .resume-job-heading span,
   .resume-company,
   .resume-job li {
-    font-size: 8.5pt;
+    font-size: 9.5pt;
   }
 
   .resume-job p,
